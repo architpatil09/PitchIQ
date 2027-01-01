@@ -1,6 +1,6 @@
 # PitchIQ Lite
 
-What would one result change in a football league? Browse fixtures, search clubs and try a score to see the projected standings. The included season is fictional, with 8 clubs, 12 completed matches and 16 upcoming fixtures. No account or API key is needed for the demo.
+What would one result change in a football league? Browse fixtures, search clubs and try a score to see the projected standings. The included season is fictional, with 8 clubs, 12 completed matches and 16 upcoming fixtures.
 
 ## Run locally
 
